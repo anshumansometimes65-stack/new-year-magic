@@ -1,0 +1,58 @@
+<!doctype html>
+<!-- A Little New Year Magic | @anshumanbuilds -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="author" content="@anshumanbuilds">
+<title>A Little New Year Magic ✨</title>
+<meta name="description" content="Six little chapters of New Year wishes for 2027.">
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="bg"><div data-bg="cottage"></div><div data-bg="forest"></div><div data-bg="fireworks"></div></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="music" hidden aria-label="Toggle music">🔊</button>
+<main>
+<section class="ch on" data-photo="cottage">
+  <p class="big">❄️</p><h1>A Little New Year Magic ✨</h1>
+  <p>Six little chapters of warm wishes for 2027.</p>
+  <button class="btn" id="enter">ENTER THE MAGIC</button>
+</section>
+<section class="ch" data-photo="forest">
+  <h2 id="cdTitle">Until midnight</h2>
+  <div id="clock" role="timer"></div>
+  <button class="ghost" id="preview">Preview midnight (10 seconds)</button>
+  <button class="btn next">Open the greetings</button>
+</section>
+<section class="ch" data-photo="cottage">
+  <h2>Six little greetings</h2><p>Tap a card to open it.</p>
+  <div id="cards"></div>
+  <button class="btn next">Wish through the year</button>
+</section>
+<section class="ch" data-photo="forest">
+  <h2>Twelve months, twelve wishes</h2>
+  <div id="months"></div>
+  <p id="wish" class="panel" aria-live="polite">Pick a month 🪷</p>
+  <button class="btn next">Light up the sky</button>
+</section>
+<section class="ch" data-photo="fireworks" id="show">
+  <h2>Midnight celebration</h2><p>Tap the sky to launch a firework.</p>
+  <button class="ghost" id="confetti">Throw confetti</button>
+  <button class="btn next">One last greeting</button>
+</section>
+<section class="ch" data-photo="cottage">
+  <p class="big">🌻 6 🪷</p><h2>Happy New Year 2027</h2>
+  <p class="panel" id="final">May your days be bright like sunflowers, calm like a lotus, and full of people who make you smile. Happy New Year 2027! ✨</p>
+  <div><button class="ghost" id="copy">Copy wish</button> <button class="btn" id="share">Share the magic</button></div>
+  <button class="ghost" id="replay">Start again</button>
+</section>
+</main>
+<nav id="dots" hidden></nav>
+<div id="toast" role="status"></div>
+<footer>@anshumanbuilds</footer>
+<script src="script.js"></script>
+</body>
+</html>
