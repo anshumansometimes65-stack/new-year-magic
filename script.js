@@ -110,7 +110,7 @@ function size() {
 addEventListener('resize', size); size();
 const snow = Array.from({ length: calm ? 20 : 70 }, () => ({ x: rand(0, W), y: rand(0, H), r: rand(1, 3), v: rand(.3, 1.1) }));
 function launch(x = rand(W * .15, W * .85), y = rand(H * .12, H * .45)) { if (rockets.length < 8) rockets.push({ x, y: H, to: y }); }
-function add(p) { if (parts.length < 700) parts.push(p); }
+function add(p) { if (parts.length < 1500) parts.push(p); }
 function explode(x, y) {
   const c = colors[Math.random() * colors.length | 0];
   for (let i = 0; i < 70; i++) { const a = rand(0, 6.283), s = rand(1, 5); add({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: rand(45, 80), c, g: .04, drag: .97 }); }
